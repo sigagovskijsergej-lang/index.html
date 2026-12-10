@@ -1,0 +1,4 @@
+{
+  "runtime": "python_web",
+  "startCommand": "gunicorn app:app --bind 0.0.0.0:$PORT"
+}
